@@ -9,7 +9,7 @@
 **1. In this video, what was the most interesting story or idea for you?**
 
 
-Set the habit what you want to make right after something you already do.and to change my behaviour.
+The most interesting idea for me was to attach a new habit to something I already do regularly This helps me to change my behaviour.
 
 ----
 
@@ -17,25 +17,23 @@ Set the habit what you want to make right after something you already do.and to 
 
 using B=MAP is the formula to develop a new habits .
 
-   - M : motivation 
-   - A : ability
-   - P : Prompt
-
-
+   - M  M – Motivation: Having interest to do something.
+   - A  Ability: Making sure the task is easy to do.
+   - P  Prompt: Having a reminder to start the habit.
 
 ----
 
 
 **3. Why it is important to "Shine" or Celebrate after each successful completion of habit? (This is the most important concept in today's topic. Whatever you celebrate becomes a habit)**
 
-It is important to shine or celebrate after the small sucess also beacause when you  feel sucessful at something even if it's tiny you confidence will incewase and your motivation also increases.
+It is important to shine or celebrate after the small sucess also beacause when you  feel sucessful at something even if it's tiny you confidence will incerase and your motivation also increases.
 
 
 ----
 
 **4. In this video, what was the most interesting story or idea for you?**
 
-The most intresting point is Most people think they lack motivation when what they really is clarity.
+The most intresting point is Most people think they lack motivation when what they really lack is clarity.
 
 ----
 
@@ -48,7 +46,7 @@ You change your identity by first deciding the type of person you want to become
 
 **6. Write about the book's perspective on how to make a habit easier to do?**
 
-prepare your surroundings in advance to make future actions effortless , such as laying out workout clothes the night before 
+prepare your surroundings in advance to make future actions effortless , such as laying out workout clothes the night before .
 
 
 ----
